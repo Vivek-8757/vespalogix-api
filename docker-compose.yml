@@ -1,0 +1,11 @@
+version: '3.9'
+
+services:
+  vespalogix-api:
+    build: .
+    container_name: vespalogix-api
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    restart: unless-stopped

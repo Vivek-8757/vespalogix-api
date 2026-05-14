@@ -1,0 +1,1 @@
+{"version":3,"file":"sensorRoutes.js","sourceRoot":"","sources":["../../src/routes/sensorRoutes.ts"],"names":[],"mappings":";;AAAA,qCAAiC;AACjC,sEAAkF;AAClF,6CAAyE;AACzE,2DAA6D;AAE7D,MAAM,MAAM,GAAG,IAAA,gBAAM,GAAE,CAAC;AAGxB,MAAM,CAAC,IAAI,CAAC,SAAS,EAAE,8BAAgB,EAAE,0BAAmB,EAAE,gCAAa,CAAC,CAAC;AAG7E,MAAM,CAAC,GAAG,CAAC,WAAW,EAAE,qBAAc,EAAE,mCAAgB,CAAC,CAAC;AAE1D,kBAAe,MAAM,CAAC"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"dynamodb.d.ts","sourceRoot":"","sources":["../../src/config/dynamodb.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,cAAc,EAAE,MAAM,0BAA0B,CAAC;AAC1D,OAAO,EAAE,sBAAsB,EAAE,MAAM,uBAAuB,CAAC;AAuB/D,QAAA,MAAM,YAAY,gBAAoC,CAAC;AAGvD,eAAO,MAAM,GAAG,wBAQd,CAAC;AAGH,wBAAsB,oBAAoB,IAAI,OAAO,CAAC,IAAI,CAAC,CAS1D;AAED,OAAO,EAAE,YAAY,EAAE,CAAC"}
